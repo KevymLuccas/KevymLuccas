@@ -15,11 +15,17 @@
 
 <img align="right" width="205" src="https://raw.githubusercontent.com/KevymLuccas/assets/main/mascote.png" alt="Mascote Fantom">
 
-Eae! Sou dev full stack e toco a Fantom Tecnologias.
+Eae! Sou desenvolvedor full stack e toco a Fantom Tecnologias.
 
-Comecei no operacional, no mercado, como conferente fiscal, estudando Python sozinho só pra automatizar tarefa chata. Quando vi o computador fazer em segundos o que me tomava horas, não teve mais volta: vieram HTML, CSS, JS, Laravel, PHP e depois Node.js e Vue.js, tudo autodidata com a IA do meu lado.
+Minha história com tecnologia começou no mercado, como conferente fiscal. Era eu, uma pilha de planilha e um monte de tarefa repetitiva que me dava sono. Comecei a estudar Python paralelamente, no meu tempo, só pra automatizar aquilo. Quando vi o computador fazer em segundos o que me tomava horas, não teve mais volta: vieram HTML, CSS, JS, Laravel, PHP e depois Node.js e Vue.js, tudo autodidata, com a IA de professor.
 
-Hoje meu foco é desenvolver **sistema web sob medida** pra empresa e pessoa. A IA fica no centro do meu processo: construo com agentes como Claude Code, Gemini e Codex e estudo cada modelo novo que sai pra estar sempre na frente.
+Da área fiscal fui pra controladoria, onde parei de fazer scriptzinho solto e comecei a construir sistema de verdade. Foi aí que caiu a ficha de que eu podia fazer isso sob medida pra qualquer empresa, e em 2025 montei a Fantom. De lá pra cá venho pegando experiência projeto a projeto: entender o que o cliente precisa, tocar tudo do início ao fim e aprender a lidar com gente, não só com código.
+
+Hoje meu foco é desenvolver **sistemas web sob medida** pra empresas e pessoas. Já são mais de 20 projetos entregues no 99Freelas e na Workana, com nota média acima de 4,8, o que me colocou entre os 900 em TI nas plataformas numa base de mais de 15 milhões de freelancers. A IA fica no centro do meu processo: construo com agentes como Claude Code, Gemini e Codex e estudo cada modelo novo que sai pra estar sempre na frente.
+
+Meu diferencial é o caminho: vim do operacional, senti a dor na pele antes de virar código. Por isso não entrego só o que foi pedido, entendo o problema por dentro e construo o que resolve de verdade. E num mercado que muda toda semana, quase toda empresa precisa de alguém que acompanhe esse ritmo e fique por dentro do que vem. É aí que eu vivo: testando, aprendendo e evoluindo o tempo todo.
+
+Tô sempre construindo. Se for projeto onde a tecnologia gera resultado real, vou estar presente.
 
 <br clear="right">
 
