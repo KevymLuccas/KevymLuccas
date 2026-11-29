@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" width="100%" alt="Kevym Luccas - Desenvolvedor Full Stack">
+  <img src="banner.jpg" width="100%" alt="Kevym Luccas - Desenvolvedor Full Stack">
 </p>
 
 <p align="center">
