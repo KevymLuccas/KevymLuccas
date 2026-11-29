@@ -13,11 +13,15 @@
 
 ---
 
+<img align="right" width="205" src="https://raw.githubusercontent.com/KevymLuccas/assets/main/mascote.png" alt="Mascote Fantom">
+
 Eae! Sou dev full stack e toco a Fantom Tecnologias.
 
 Comecei no operacional, no mercado, como conferente fiscal, estudando Python sozinho só pra automatizar tarefa chata. Quando vi o computador fazer em segundos o que me tomava horas, não teve mais volta: vieram HTML, CSS, JS, Laravel, PHP e depois Node.js e Vue.js, tudo autodidata com a IA do meu lado.
 
 Hoje meu foco é desenvolver **sistema web sob medida** pra empresa e pessoa. A IA fica no centro do meu processo: construo com agentes como Claude Code, Gemini e Codex e estudo cada modelo novo que sai pra estar sempre na frente.
+
+<br clear="right">
 
 ### Stack
 
