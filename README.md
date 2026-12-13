@@ -35,10 +35,10 @@ Vim da operação fiscal e da controladoria antes de liderar tecnologia. Isso me
 
 <table>
 <tr>
-<td width="72" align="center" valign="top"><h3>🏗️</h3></td>
+<td width="96" align="center" valign="top"><br>🏗️<br><b>2026</b><br><sub>atual</sub></td>
 <td>
 
-**Tech Lead** · Sum Engenharia
+**Tech Lead** · Sum Engenharia<br>
 <sub>dez 2026 – atual · São Paulo, SP · Híbrido</sub>
 
 Liderança técnica do ecossistema digital corporativo: plataformas integradas de gestão de obras, orçamentos, suprimentos, RH e comercial. Engenharia AI-Native, automação de processos e governança de TI.
@@ -46,10 +46,10 @@ Liderança técnica do ecossistema digital corporativo: plataformas integradas d
 </td>
 </tr>
 <tr>
-<td align="center" valign="top"><h3>🚀</h3></td>
+<td align="center" valign="top"><br>🚀<br><b>2025</b><br><sub>atual</sub></td>
 <td>
 
-**Fundador & Tech Lead Full Stack** · Fantom Tecnologias
+**Fundador & Tech Lead Full Stack** · Fantom Tecnologias<br>
 <sub>fev 2025 – atual · Remoto</sub>
 
 +20 sistemas entregues sob medida, avaliação máxima no 99Freelas Premium e Top 900 de TI numa base de +15 milhões de profissionais. SaaS multiusuário com cobrança recorrente, sistemas de gestão setoriais, atendimento pela API oficial do WhatsApp e integrações com meios de pagamento e ERPs.
@@ -57,10 +57,10 @@ Liderança técnica do ecossistema digital corporativo: plataformas integradas d
 </td>
 </tr>
 <tr>
-<td align="center" valign="top"><h3>📊</h3></td>
+<td align="center" valign="top"><br>📊<br><b>2025</b><br><sub>2026</sub></td>
 <td>
 
-**Assistente de Controladoria** (Pleno · Júnior) · HBM Assessores
+**Assistente de Controladoria** (Pleno · Júnior) · HBM Assessores<br>
 <sub>fev 2025 – out 2026 · Rio Verde, GO</sub>
 
 Sistemas internos com Vue.js, Python, APIs REST e controle de acesso por perfil. Pipelines em Python + IA para conciliação e auditoria fiscal.
@@ -68,10 +68,10 @@ Sistemas internos com Vue.js, Python, APIs REST e controle de acesso por perfil.
 </td>
 </tr>
 <tr>
-<td align="center" valign="top"><h3>🧾</h3></td>
+<td align="center" valign="top"><br>🧾<br><b>2022</b><br><sub>2025</sub></td>
 <td>
 
-**Conferente Fiscal** · **Estagiário Administrativo** · Campeão Supermercados
+**Conferente Fiscal** · **Estagiário Administrativo** · Campeão Supermercados<br>
 <sub>nov 2022 – fev 2025</sub>
 
 Onde tudo começou: automações em Python, Google Sheets e Apps Script para auditoria de NF-e e rotinas do ERP. Foi vendo o computador fazer em segundos o que levava horas que não teve mais volta.
@@ -127,7 +127,7 @@ Código aberto pra mostrar como eu trabalho: testes, validação e documentaçã
 
 ## 🎓 Formação
 
-**CST em Gestão da Tecnologia da Informação** · Anhanguera Educacional
+**CST em Gestão da Tecnologia da Informação** · Anhanguera Educacional<br>
 <sub>fev 2024 – jul 2026</sub>
 
 ## 🔥 Atividade

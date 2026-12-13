@@ -14,9 +14,9 @@
     </linearGradient>
     <style>
       .sans { font-family: 'Inter', 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; }
-      .n { font-size: 46px; font-weight: 800; fill: url(#num); }
-      .l { font-size: 16px; font-weight: 600; fill: #E9E7FF; }
-      .s { font-size: 13px; font-weight: 500; fill: #9A98C2; }
+      .n { font-size: 50px; font-weight: 800; fill: url(#num); }
+      .l { font-size: 21px; font-weight: 600; fill: #E9E7FF; }
+      .s { font-size: 16px; font-weight: 500; fill: #9A98C2; }
     </style>
   </defs>
   <rect x="1" y="1" width="1278" height="168" rx="18" fill="url(#bg)" stroke="url(#edge)" stroke-width="1.5"/>
@@ -26,20 +26,20 @@
     <line x1="960" y1="34" x2="960" y2="136"/>
   </g>
   <g class="sans" text-anchor="middle">
-    <text x="160" y="84" class="n">+20</text>
-    <text x="160" y="114" class="l">sistemas entregues</text>
-    <text x="160" y="136" class="s">SaaS, gestão e integrações</text>
+    <text x="160" y="80" class="n">+20</text>
+    <text x="160" y="116" class="l">sistemas entregues</text>
+    <text x="160" y="142" class="s">SaaS, gestão e integrações</text>
 
-    <text x="480" y="84" class="n">Top 900</text>
-    <text x="480" y="114" class="l">em TI</text>
-    <text x="480" y="136" class="s">99Freelas e Workana · +15M profissionais</text>
+    <text x="480" y="80" class="n">Top 900</text>
+    <text x="480" y="116" class="l">em TI</text>
+    <text x="480" y="142" class="s">99Freelas e Workana · +15M profissionais</text>
 
-    <text x="800" y="84" class="n">★ Máxima</text>
-    <text x="800" y="114" class="l">avaliação dos clientes</text>
-    <text x="800" y="136" class="s">99Freelas Premium</text>
+    <text x="800" y="80" class="n">★ Máxima</text>
+    <text x="800" y="116" class="l">avaliação dos clientes</text>
+    <text x="800" y="142" class="s">99Freelas Premium</text>
 
-    <text x="1120" y="84" class="n">1.400+</text>
-    <text x="1120" y="114" class="l">contribuições</text>
-    <text x="1120" y="136" class="s">no último ano</text>
+    <text x="1120" y="80" class="n">1.400+</text>
+    <text x="1120" y="116" class="l">contribuições</text>
+    <text x="1120" y="142" class="s">no último ano</text>
   </g>
 </svg>
