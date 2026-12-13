@@ -112,6 +112,7 @@ Código aberto pra mostrar como eu trabalho: testes, validação e documentaçã
 | Projeto | O que faz | Stack |
 |---|---|---|
 | [**escritorio-virtual-ia**](https://github.com/KevymLuccas/escritorio-virtual-ia) | Escritório 3D em tempo real onde agentes de IA trabalham: salas, tarefas, chat e painel de atividade. Roda em modo demo | React Three Fiber · TypeScript · Node |
+| [**portal-noticias-ia**](https://github.com/KevymLuccas/portal-noticias-ia) | Portal de notícias 100% automatizado: coleta, reescreve com IA, gera capas, publica o site e posta nas redes sozinho | Python · LLMs · site estático |
 | [**pix-brcode**](https://github.com/KevymLuccas/pix-brcode) | Gera, lê e valida Pix copia e cola (BR Code), conferido com os exemplos oficiais do Banco Central | TypeScript · zero dependências · CLI |
 | [**validador-br**](https://github.com/KevymLuccas/validador-br) | Valida e gera CPF, CNPJ (inclusive o novo alfanumérico), PIS, RENAVAM, placa Mercosul, chave de NF-e, telefone e CEP | Python puro · CLI |
 | [**boleto-br**](https://github.com/KevymLuccas/boleto-br) | Lê e valida boleto bancário e de arrecadação: linha digitável ↔ código de barras, valor e vencimento com o novo fator de 2025 | TypeScript · zero dependências · CLI |
