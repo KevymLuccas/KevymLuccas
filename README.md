@@ -111,9 +111,13 @@ Código aberto pra mostrar como eu trabalho: testes, validação e documentaçã
 
 | Projeto | O que faz | Stack |
 |---|---|---|
+| [**escritorio-virtual-ia**](https://github.com/KevymLuccas/escritorio-virtual-ia) | Escritório 3D em tempo real onde agentes de IA trabalham: salas, tarefas, chat e painel de atividade. Roda em modo demo | React Three Fiber · TypeScript · Node |
+| [**pix-brcode**](https://github.com/KevymLuccas/pix-brcode) | Gera, lê e valida Pix copia e cola (BR Code), conferido com os exemplos oficiais do Banco Central | TypeScript · zero dependências · CLI |
 | [**painel-financeiro-vue**](https://github.com/KevymLuccas/painel-financeiro-vue) | Painel de fluxo de caixa com KPIs, gráfico mensal, filtros e exportação CSV · [**demo ao vivo**](https://kevymluccas.github.io/painel-financeiro-vue/) | Vue 3 · TypeScript · Vite |
 | [**extrator-documentos-ia**](https://github.com/KevymLuccas/extrator-documentos-ia) | Lê notas fiscais de serviço, boletos e contas de consumo e devolve JSON validado | Python · FastAPI · Pydantic · IA |
 | [**csv-para-ofx**](https://github.com/KevymLuccas/csv-para-ofx) | Converte extrato bancário em CSV para OFX, pronto pra conciliação contábil | Python puro · CLI |
+
+<p align="center"><a href="https://github.com/KevymLuccas/escritorio-virtual-ia"><img src="https://raw.githubusercontent.com/KevymLuccas/escritorio-virtual-ia/main/docs/escritorio.png" width="85%" alt="Escritório Virtual de IA" /></a></p>
 
 <p align="center"><a href="https://kevymluccas.github.io/painel-financeiro-vue/"><img src="https://raw.githubusercontent.com/KevymLuccas/painel-financeiro-vue/main/docs/painel.png" width="85%" alt="Painel Financeiro: demo ao vivo" /></a></p>
 
