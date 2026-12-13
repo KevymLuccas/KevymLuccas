@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <a href="https://fantomstore.com.br/kevymluccas"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1200&color=5AA9FF&center=true&vCenter=true&width=640&lines=Sistemas+web+sob+medida+para+empresas;Full+Stack+AI-Native+%C2%B7+Python+%C2%B7+PHP+%C2%B7+Vue;Fundador+da+Fantom+Tecnologias" alt="Sistemas web sob medida para empresas" /></a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" />
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white" />
@@ -54,6 +58,8 @@ Código aberto pra mostrar como eu trabalho: testes, validação e documentaçã
 | [extrator-documentos-ia](https://github.com/KevymLuccas/extrator-documentos-ia) | Lê notas fiscais de serviço, boletos e contas de consumo e devolve JSON validado | Python, FastAPI, Pydantic, IA |
 | [csv-para-ofx](https://github.com/KevymLuccas/csv-para-ofx) | Converte extrato bancário em CSV para OFX, pronto pra conciliação contábil | Python puro, CLI |
 
+<p align="center"><a href="https://kevymluccas.github.io/painel-financeiro-vue/"><img src="https://raw.githubusercontent.com/KevymLuccas/painel-financeiro-vue/main/docs/painel.png" width="85%" alt="Painel Financeiro: demo ao vivo" /></a></p>
+
 ### Alguns projetos
 
 Trabalhos entregues pra empresas e clientes freela. Os detalhes de cada um tão no meu portfólio.
@@ -72,6 +78,12 @@ Trabalhos entregues pra empresas e clientes freela. Os detalhes de cada um tão 
 ### Números
 
 +20 projetos entregues no 99Freelas e na Workana · nota média acima de 4,8 · entre os Top 900 do mundo em TI numa base de +15 milhões de freelancers.
+
+### Atividade
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=KevymLuccas&theme=transparent&hide_border=true&background=06070D&ring=5AA9FF&fire=A97DFF&currStreakLabel=5AA9FF&sideLabels=9AA3B2&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9AA3B2&locale=pt_BR" alt="Sequência de contribuições" />
+</p>
 
 ### Fala comigo
 
