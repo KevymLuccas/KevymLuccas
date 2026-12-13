@@ -9,6 +9,10 @@
   <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
 </p>
 
 ---
@@ -33,9 +37,9 @@ Tô sempre construindo. Se for projeto onde a tecnologia gera resultado real, vo
 
 | Área | O que uso |
 |------|-----------|
-| Linguagens | Python, JavaScript, PHP |
+| Linguagens | Python, JavaScript, TypeScript, PHP |
 | Back-end | Laravel, Node.js |
-| Front-end | Vue.js, HTML, CSS |
+| Front-end | Vue.js, React, HTML, CSS |
 | Banco | MySQL, PostgreSQL |
 | IA no fluxo | Claude Code, Gemini, Codex |
 | Ferramentas | Git, GitHub, VS Code |
@@ -53,19 +57,14 @@ Trabalhos entregues pra empresas e clientes freela. Os detalhes de cada um tão 
 - Global News
 - Consult Assessoria
 
-**Portfólio completo:** https://fantomstore.com.br/kevymluccas
+**Portfólio completo:** [fantomstore.com.br/kevymluccas](https://fantomstore.com.br/kevymluccas)
 
 ### Números
 
 +20 projetos entregues no 99Freelas e na Workana · nota média acima de 4,8 · entre os Top 900 do mundo em TI numa base de +15 milhões de freelancers.
 
-### GitHub
-
-![Stats](https://github-readme-stats.vercel.app/api?username=KevymLuccas&show_icons=true&hide_border=true&title_color=5aa9ff&icon_color=a97dff&text_color=9aa3b2&bg_color=06070d)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=KevymLuccas&layout=compact&hide_border=true&title_color=5aa9ff&text_color=9aa3b2&bg_color=06070d)
-
 ### Fala comigo
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kevym-lucas-4ab109272)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kevymluccas)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat&logo=whatsapp&logoColor=white)](https://wa.me/556492497235)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:luccas@fantomtecnologias.com.br)
