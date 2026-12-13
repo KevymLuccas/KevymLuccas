@@ -44,6 +44,16 @@ Tô sempre construindo. Se for projeto onde a tecnologia gera resultado real, vo
 | IA no fluxo | Claude Code, Gemini, Codex |
 | Ferramentas | Git, GitHub, VS Code |
 
+### Projetos abertos
+
+Código aberto pra mostrar como eu trabalho: testes, validação e documentação de ponta a ponta.
+
+| Projeto | O que faz | Stack |
+|---|---|---|
+| [painel-financeiro-vue](https://github.com/KevymLuccas/painel-financeiro-vue) | Painel de fluxo de caixa com KPIs, gráfico mensal, filtros e exportação CSV. [Demo ao vivo](https://kevymluccas.github.io/painel-financeiro-vue/) | Vue 3, TypeScript, Vite |
+| [extrator-documentos-ia](https://github.com/KevymLuccas/extrator-documentos-ia) | Lê notas fiscais de serviço, boletos e contas de consumo e devolve JSON validado | Python, FastAPI, Pydantic, IA |
+| [csv-para-ofx](https://github.com/KevymLuccas/csv-para-ofx) | Converte extrato bancário em CSV para OFX, pronto pra conciliação contábil | Python puro, CLI |
+
 ### Alguns projetos
 
 Trabalhos entregues pra empresas e clientes freela. Os detalhes de cada um tão no meu portfólio.
