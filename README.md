@@ -113,6 +113,7 @@ Código aberto pra mostrar como eu trabalho: testes, validação e documentaçã
 |---|---|---|
 | [**escritorio-virtual-ia**](https://github.com/KevymLuccas/escritorio-virtual-ia) | Escritório 3D em tempo real onde agentes de IA trabalham: salas, tarefas, chat e painel de atividade. Roda em modo demo | React Three Fiber · TypeScript · Node |
 | [**portal-noticias-ia**](https://github.com/KevymLuccas/portal-noticias-ia) | Portal de notícias 100% automatizado: coleta, reescreve com IA, gera capas, publica o site e posta nas redes sozinho | Python · LLMs · site estático |
+| [**reforma-tributaria-js**](https://github.com/KevymLuccas/reforma-tributaria-js) | SDK e CLI para a calculadora oficial da Receita (CBS, IBS e IS), testado contra a calculadora rodando | TypeScript · SDK · CLI |
 | [**mapa-lgpd**](https://github.com/KevymLuccas/mapa-lgpd) | Encontra dados pessoais (CPF, CNPJ, CNH, Pix…) em pastas, planilhas e bancos, gera o inventário LGPD e mascara arquivos | Python · CLI · relatório HTML |
 | [**pix-brcode**](https://github.com/KevymLuccas/pix-brcode) | Gera, lê e valida Pix copia e cola (BR Code), conferido com os exemplos oficiais do Banco Central | TypeScript · zero dependências · CLI |
 | [**validador-br**](https://github.com/KevymLuccas/validador-br) | Valida e gera CPF, CNPJ (inclusive o novo alfanumérico), PIS, RENAVAM, placa Mercosul, chave de NF-e, telefone e CEP | Python puro · CLI |
